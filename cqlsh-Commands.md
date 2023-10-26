@@ -57,7 +57,7 @@ If you are logged in to CQLSH, you can use the SOURCE command:
 SOURCE '/mydir/myfile.cql'
 ```
 
-[[3\]](https://stackoverflow.com/questions/22495409/how-to-run-cql-files-cql-from-within-cqlsh)
+[[1\]](https://stackoverflow.com/questions/22495409/how-to-run-cql-files-cql-from-within-cqlsh)
 
 ## Running CQLSH In Docker
 
